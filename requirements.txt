@@ -1,0 +1,8 @@
+numpy==1.26.0
+torch==2.9.1
+git+https://github.com/aftoul/torch_flops.git
+torchvision==0.24.1
+transformers==4.57.3
+datasets==4.4.2
+mealpy==3.0.3
+
